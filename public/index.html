@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auth Microservice</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Auth Microservice</h1>
+    <section id="auth-view">
+      <div class="tabs"><button id="login-tab" class="active">Sign in</button><button id="register-tab">Sign up</button></div>
+      <form id="login-form">
+        <h2>Sign in</h2>
+        <label>Username<input name="username" required minlength="3" autocomplete="username"></label>
+        <label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+        <button type="submit">Login</button>
+        <p class="switch">Belum punya akun? <a href="#" id="to-register">Sign up</a></p>
+      </form>
+      <form id="register-form" class="hidden">
+        <h2>Sign up</h2>
+        <label>Username<input name="username" required minlength="3" autocomplete="username"></label>
+        <label>Password<input name="password" type="password" required minlength="6" autocomplete="new-password"></label>
+        <label>Confirm password<input name="confirmPassword" type="password" required minlength="6" autocomplete="new-password"></label>
+        <button type="submit">Register</button>
+        <p class="switch">Sudah punya akun? <a href="#" id="to-login">Sign in</a></p>
+      </form>
+    </section>
+    <section id="dashboard" class="hidden">
+      <h2>Dashboard</h2><p>Selamat datang, <strong id="username"></strong>!</p>
+      <button id="logout">Log out</button>
+    </section>
+    <p id="message" role="status"></p>
+  </main>
+  <script src="/app.js"></script>
+</body></html>
